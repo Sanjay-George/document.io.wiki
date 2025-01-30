@@ -1,4 +1,4 @@
-Following is our tech stack. One main focus of the project is to keep it **as lean as possible** (alap). So, reuse existing libraries and tools and pick a new one only if needed.
+Following is our tech stack. One main focus of the project is to keep it **as lean as possible**. So, reuse existing libraries and tools and pick a new one only if needed.
 
 # UI
 
